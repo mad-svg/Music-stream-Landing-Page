@@ -1,0 +1,331 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #0b0b0b;
+  color: #fff;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0, 0, 0, 0.8);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #ff0077;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ff0077;
+}
+
+.btn {
+  background-color: #ff0077;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+  background-color: #ff3388;
+  transform: scale(1.05);
+}
+
+
+.hero {
+  background: url('https://wallpapercave.com/wp/wp8513321.jpg')
+  center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #ddd;
+}
+
+.features {
+  background-color: #111;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.features h2 {
+  font-size: 2rem;
+  margin-bottom: 50px;
+  color: #ff0077;
+}
+
+.feature-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.feature {
+  background: #1b1b1b;
+  border-radius: 15px;
+  padding: 30px;
+  width: 280px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.feature:hover {
+  transform: translateY(-10px);
+  background: #222;
+}
+
+.feature h3 {
+  color: #ff0077;
+  margin-bottom: 15px;
+}
+
+
+.artists {
+  background: #0e0e0e;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.artists h2 {
+  color: #ff0077;
+  margin-bottom: 50px;
+  font-size: 2rem;
+}
+
+.artist-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.artist-card {
+  background: #1a1a1a;
+  border-radius: 15px;
+  width: 220px;
+  padding: 20px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.artist-card:hover {
+  transform: translateY(-10px);
+  background: #222;
+}
+
+.artist-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+
+.about {
+  background: #111;
+  padding: 100px 50px;
+  text-align: center;
+}
+
+.about h2 {
+  color: #ff0077;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+.about-content img {
+  width: 400px;
+  border-radius: 15px;
+}
+
+.about-text {
+  max-width: 500px;
+  text-align: left;
+}
+
+.about-text p {
+  margin-bottom: 20px;
+  color: #ddd;
+  line-height: 1.6;
+}
+
+
+.testimonials {
+  background-color: #0e0e0e;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.testimonials h2 {
+  color: #ff0077;
+  margin-bottom: 50px;
+  font-size: 2rem;
+}
+
+.testimonial-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.testimonial {
+  background: #1a1a1a;
+  padding: 30px;
+  width: 300px;
+  border-radius: 15px;
+  color: #ccc;
+  font-style: italic;
+  transition: transform 0.3s;
+}
+
+.testimonial:hover {
+  transform: scale(1.05);
+  background: #222;
+}
+
+.testimonial h4 {
+  margin-top: 20px;
+  color: #ff0077;
+  font-style: normal;
+}
+
+.newsletter {
+  background: linear-gradient(135deg, #ff0077, #5e00a8);
+  text-align: center;
+  padding: 80px 20px;
+  color: #fff;
+}
+
+.newsletter h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.newsletter p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.newsletter form {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.newsletter input {
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  width: 250px;
+  font-size: 1rem;
+}
+
+.newsletter button {
+  background-color: #fff;
+  color: #ff0077;
+  font-weight: bold;
+  transition: background 0.3s, color 0.3s;
+}
+
+.newsletter button:hover {
+  background-color: #ff0077;
+  color: #fff;
+}
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #000;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-content {
+    flex-direction: column;
+  }
+
+  .feature-box,
+  .artist-container,
+  .testimonial-box {
+    flex-direction: column;
+  }
+
+  .artist-card,
+  .feature,
+  .testimonial {
+    width: 90%;
+  }
+
+  .about-content img {
+    width: 90%;
+  }
+}
